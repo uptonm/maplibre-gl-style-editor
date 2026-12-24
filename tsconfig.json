@@ -19,6 +19,6 @@
       "~/*": ["./src/*"]
     }
   },
-  "include": ["src", "build.ts", "lib", "middleware.ts"],
+  "include": ["src", "build.ts"],
   "exclude": ["node_modules", "dist"]
 }
