@@ -74,11 +74,8 @@ MapLibre GL JS, Zustand, and the official MapLibre style-spec package.
 
 ## Deployment
 
-`bun run build` produces a static app in `dist/`. Production middleware always
-reads the fleet gate, so production requires `CLERK_SECRET_KEY`,
-`GATES_ORG_ID`, and `GATES_APP_ID=maplibre-gl-style-editor` even when the gate
-is unlocked. Configure `NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY` and the optional
-Clerk sign-in/sign-up URLs when the deployment can be locked.
+`bun run build` produces a static app in `dist/`. It's public and needs no
+settings.
 
 ## Scope
 
